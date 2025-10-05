@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Work — GitHub Pages Portfolio</title>
+  <meta name="description" content="A clean, single-file portfolio showcasing my projects, running on GitHub Pages." />
+  <style>
+    /* Single-file, no external assets needed */
+    :root {
+      --maxw: 980px;
+      --pad: 18px;
+      --radius: 14px;
+    }
+    html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; }
+    header {
+      background: linear-gradient(180deg, rgba(0,0,0,.75), rgba(0,0,0,.35)), url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%221600%22 height=%22900%22><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop stop-color=%22%23266%22/><stop offset=%221%22 stop-color=%22%230bf%22/></linearGradient></defs><rect width=%22100%25%22 height=%22100%25%22 fill=%22url(%23g)%22/></svg>');
+      background-size: cover;
+      color: white;
+      padding: 72px var(--pad);
+    }
+    header .wrap, main .wrap, footer .wrap { max-width: var(--maxw); margin: 0 auto; }
+    h1 { font-size: clamp(28px, 4.5vw, 44px); margin: 0 0 10px; line-height: 1.1; }
+    p.lead { font-size: clamp(16px, 2.2vw, 20px); max-width: 70ch; opacity: .95; }
+    .cta { margin-top: 18px; display: inline-flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      border: 0; background: white; color: #111; padding: 10px 14px; border-radius: 10px;
+      font-weight: 600; text-decoration: none; display: inline-block;
+    }
+    .btn.secondary { background: rgba(255,255,255,.15); color: white; border: 1px solid rgba(255,255,255,.35); }
+    main { padding: 40px var(--pad); }
+    section { margin: 28px 0 10px; }
+    h2 { font-size: 22px; margin: 0 0 12px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      border: 1px solid #e6e6e6;
+      border-radius: var(--radius);
+      padding: 16px;
+      background: #fff;
+      transition: transform .08s ease, box-shadow .08s ease;
+    }
+    .card:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .card p { margin: 0 0 8px; font-size: 14px; color: #333; }
+    .meta { font-size: 12px; color: #666; }
+    .contact {
+      display: grid; gap: 8px; padding: 14px; border: 1px dashed #bbb; border-radius: var(--radius); background: #fafafa;
+    }
+    code { background: #f3f3f3; padding: 2px 6px; border-radius: 6px; }
+    footer { padding: 28px var(--pad) 60px; color: #555; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Hi, I'm Your&nbsp;Name</h1>
+      <p class="lead">This is my lightweight portfolio hosted with <span class="mono">GitHub Pages</span>. It’s a single <span class="mono">index.html</span> you can drop into any repo to go live.</p>
+      <div class="cta">
+        <a class="btn" href="#projects">See Projects</a>
+        <a class="btn secondary" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section id="projects">
+        <h2>Selected Work</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Project Alpha</h3>
+            <p>A concise one-liner about what this project does and why it’s cool.</p>
+            <div class="meta">Tech: HTML, CSS, JS</div>
+          </article>
+          <article class="card">
+            <h3>Project Beta</h3>
+            <p>Another project with a clear outcome and a link to the repo or demo.</p>
+            <div class="meta">Tech: Python, Flask</div>
+          </article>
+          <article class="card">
+            <h3>Project Gamma</h3>
+            <p>Short description. Replace with your real projects, screenshots, or links.</p>
+            <div class="meta">Tech: React, APIs</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About</h2>
+        <p>Replace this with a 2–3 sentence bio that highlights what you do and the kinds of problems you love solving.</p>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>
+          You can reach me at: 
+          <a href="mailto:22f2000874@ds.study.iitm.ac.in">22f2000874@ds.study.iitm.ac.in</a>
+        </p>
+        <p class="meta">To ensure the raw email string is preserved in the HTML source (GitHub Pages runs behind Cloudflare), it’s included below between the special comments.
+        </p>
+        <!--email_off-->22f2000874@ds.study.iitm.ac.in<!--/email_off-->
+      </section>
+
+      <section id="deploy">
+        <h2>Deploy on GitHub Pages</h2>
+        <ol>
+          <li>Create a new public repo on GitHub (e.g., <span class="mono">portfolio</span>).</li>
+          <li>Add this file as <span class="mono">index.html</span> at the repo root and push.</li>
+          <li>In the repo: <strong>Settings → Pages</strong> → <em>Build and deployment</em> → Source: <span class="mono">Deploy from a branch</span> → Branch: <span class="mono">main /root</span>.</li>
+          <li>Your site URL will be:
+            <ul>
+              <li>If the repo is named <span class="mono">USERNAME.github.io</span>: <code>https://USERNAME.github.io/</code></li>
+              <li>Otherwise: <code>https://USERNAME.github.io/REPO/</code></li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© <span id="y"></span> Your Name. Built as a single-file site.</p>
+    </div>
+  </footer>
+
+  <script>
+    // tiny enhancement: current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
